@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopee Affiliate Showcase - Top Deal Bàn Phím Đáng Mua Nhất</title>
+  <meta name="description" content="Danh sách các sản phẩm bàn phím máy tính giá tốt nhất Shopee, được phân tích tự động bằng AI và tích hợp mã tiếp thị liên kết.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header class="header" id="nav-header">
+    <a href="#" class="logo" id="logo-home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <path d="M16 10a4 4 0 0 1-8 0"></path>
+      </svg>
+      <span>Shopee</span>Affiliate Deals
+    </a>
+    <div class="header-actions" id="header-action-group">
+      <a href="https://github.com/duonghoanglongwork-pixel/shopee-affiliate-landing" target="_blank" style="color: var(--text-secondary); text-decoration:none; display:flex; align-items:center; gap:0.5rem;" id="github-link">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+        </svg>
+        Mã nguồn
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero & Market Stats -->
+  <section class="hero-section" id="hero-sec">
+    <div class="hero-tagline" id="tagline-badge">Phân tích tự động & Cập nhật liên tục</div>
+    <h1 class="hero-title" id="hero-heading">Danh Sách Bàn Phím Đáng Mua Nhất Shopee</h1>
+    <p class="hero-desc" id="hero-sub">
+      Dữ liệu được crawl tự động từ Shopee, tính toán giá trị thị trường và sàng lọc các sản phẩm chất lượng tốt, lượt mua cao và đánh giá thực tế từ người dùng.
+    </p>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid" id="market-stats">
+      <div class="stat-card" id="stat-card-total">
+        <span class="stat-label">Tổng số sản phẩm</span>
+        <span class="stat-value" id="stat-count">0</span>
+        <span class="stat-subtext">Đã phân tích</span>
+      </div>
+      <div class="stat-card" id="stat-card-avg">
+        <span class="stat-label">Giá trung bình</span>
+        <span class="stat-value" id="stat-avg-price">0 ₫</span>
+        <span class="stat-subtext">Phân khúc văn phòng & gaming</span>
+      </div>
+      <div class="stat-card" id="stat-card-disc">
+        <span class="stat-label">Ưu đãi lớn nhất</span>
+        <span class="stat-value" id="stat-max-discount">0%</span>
+        <span class="stat-subtext">Giảm sâu kịch sàn</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters Toolbar -->
+  <div class="toolbar" id="toolbar-panel">
+    <div class="search-wrapper" id="search-container">
+      <span class="search-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </span>
+      <input type="text" class="search-input" id="search-input" placeholder="Tìm kiếm bàn phím (VD: cơ, văn phòng, Goldtech, Sidotech)...">
+    </div>
+    
+    <div class="filter-group" id="filters-container">
+      <select class="select-filter" id="price-filter">
+        <option value="all">Mọi mức giá</option>
+        <option value="under-100">Dưới 100.000 ₫</option>
+        <option value="100-200">100.000 ₫ - 200.000 ₫</option>
+        <option value="200-500">200.000 ₫ - 500.000 ₫</option>
+        <option value="over-500">Trên 500.000 ₫</option>
+      </select>
+
+      <select class="select-filter" id="sort-filter">
+        <option value="default">Sắp xếp: Mặc định</option>
+        <option value="sold">Bán chạy nhất</option>
+        <option value="rating">Đánh giá tốt nhất</option>
+        <option value="price-asc">Giá: Thấp đến Cao</option>
+        <option value="price-desc">Giá: Cao đến Thấp</option>
+        <option value="discount">Giảm giá nhiều nhất</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Products Container -->
+  <main class="products-container" id="main-content">
+    <div class="products-grid" id="products-grid">
+      <!-- Loaded dynamically via JS -->
+      <div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 4rem 0;" id="loading-text">
+        ⏳ Đang tải dữ liệu sản phẩm...
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="empty-state">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="8" y1="12" x2="16" y2="12"></line>
+      </svg>
+      <h3>Không tìm thấy sản phẩm phù hợp</h3>
+      <p>Thử tìm kiếm với từ khóa khác hoặc điều chỉnh bộ lọc giá.</p>
+    </div>
+  </main>
+
+  <!-- Floating Settings Panel for Affiliate Suffix -->
+  <button class="settings-toggle" id="settings-toggle" aria-label="Affiliate Settings">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="3"></circle>
+      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+    </svg>
+  </button>
+  
+  <div class="settings-panel" id="settings-panel">
+    <div class="settings-title">Cấu hình Affiliate Shopee</div>
+    <div class="input-group">
+      <label for="aff-input">Tham số Affiliate (Đuôi Link)</label>
+      <input type="text" class="panel-input" id="aff-input" placeholder="Ví dụ: utm_source=yourid&utm_medium=shopee">
+      <small style="color: var(--text-muted); font-size: 0.75rem; line-height:1.3;">
+        Hệ thống sẽ tự động ghép thêm chuỗi này vào đuôi của các liên kết Shopee sản phẩm.
+      </small>
+    </div>
+    <button class="save-btn" id="save-settings">Lưu cấu hình</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer-section">
+    <p>&copy; 2026 Shopee Affiliate Showcase. Toàn bộ dữ liệu được crawl tự động từ Shopee.vn.</p>
+    <p style="margin-top: 0.5rem; color: var(--text-muted);">Không thuộc sở hữu hay liên kết pháp lý trực tiếp với Shopee Inc.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
